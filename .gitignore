@@ -1,0 +1,7 @@
+data/
+datasets/
+models/
+*.pth
+*.bin
+__pycache__/
+*.ipynb_checkpoints/
